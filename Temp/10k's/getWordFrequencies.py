@@ -1,0 +1,2 @@
+#
+from getWords import readDoc
